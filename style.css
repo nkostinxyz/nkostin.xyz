@@ -1,0 +1,144 @@
+:root {
+    --bg: #ffffff;
+    --fg: #1f2328;
+    --muted: #59636e;
+    --border: #d1d9e0;
+    /* --link: #0969da; */
+    --link: #0000ff;
+
+    --spacing: 1rem;
+    --width: 800px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    max-width: var(--width);
+    margin: 0 auto;
+    padding: 2rem var(--spacing);
+
+    background: var(--bg);
+    color: var(--fg);
+
+    font-family: sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+header {
+	margin-bottom: 2rem;
+}
+
+footer {
+	margin-top: 2rem;
+	padding-top: 1rem;
+	border-top: 1px solid #dddddd;
+	color: var(--muted);
+}
+
+nav {
+	display: flex;
+	gap: 1.5rem;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    line-height: 1.25;
+    margin: 1.5rem 0 var(--spacing);
+}
+
+h1, h2 {
+    padding-bottom: 0.3em;
+    /* border-bottom: 1px solid var(--border); */
+}
+
+p, ul, ol, pre, blockquote, table {
+    margin: 0 0 var(--spacing);
+}
+
+a {
+    color: var(--link);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+ul, ol {
+    padding-left: 2rem;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid var(--border);
+    margin: 1.5rem 0;
+}
+
+code, pre {
+    background: #f6f8fa;
+    border-radius: 6px;
+    font-family: monospace;
+    font-size: 0.9em;
+}
+
+code {
+    padding: 0.2em 0.4em;
+}
+
+pre {
+    padding: var(--spacing);
+    overflow-x: auto;
+}
+
+pre code {
+    padding: 0;
+}
+
+blockquote {
+    padding-left: var(--spacing);
+    border-left: 4px solid var(--border);
+    color: var(--muted);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th, td {
+    border: 1px solid var(--border);
+    padding: 0.5rem 1rem;
+    text-align: left;
+}
+
+tr:nth-child(even) {
+    background: #f6f8fa;
+}
+
+.social-links {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.social-links a {
+    display: inline-flex;
+}
+
+.social-links img {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+}
+
+.social-links a:hover {
+    opacity: 0.6;
+}
